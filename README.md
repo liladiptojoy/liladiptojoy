@@ -10,7 +10,7 @@
 
 <p align="center">
   <strong>
-    Computational Materials Science · Materials Informatics · Scientific ML · HPC
+    AI for Computational Materials Science · Scientific Machine Learning · HPC
   </strong>
 </p>
 
@@ -38,25 +38,27 @@ experimental research, one peer-reviewed journal publication,
 one international oral presentation, and one conference
 poster presentation.
 
-Building upon this experimental foundation, I am pursuing
-self-directed computational studies, with Deep-ML as my
-primary focus, to strengthen the mathematical and algorithmic
-foundations required for independent scientific research.
+Building on my experimental research background, I am pursuing
+self-directed computational studies, with **Deep-ML as my primary
+learning focus**.
 
-My goal is to pursue an MS or PhD in AI-driven computational
-materials science in the United States in Fall 2028.
+My goal is to pursue an MS or PhD in the United States in Fall 2028,
+with a research focus on AI for computational materials science.
 
 ---
 
 ## Research Interests
 
 - AI for Computational Materials Science
-- Materials Informatics
-- Scientific Machine Learning (SciML)
-- Atomistic Modeling and Multiscale Simulation
-- Geometric Deep Learning and Equivariant GNNs
+- Materials Informatics and Scientific Machine Learning (SciML)
+- Geometric Deep Learning and Equivariant Graph Neural Networks (GNNs)
 - Machine Learning Interatomic Potentials (MLIPs)
-- High-Performance Computing (HPC)
+- AI-Accelerated Atomistic and Multiscale Simulations (DFT and MD)
+- Physics-Informed Machine Learning
+- Generative AI and Inverse Materials Design
+- AI for Metal–Organic Frameworks (MOFs) and Porous Materials
+- Autonomous Materials Discovery and Scientific Foundation Models
+- High-Performance Computing (HPC) for AI and Materials Science
 
 ---
 
@@ -86,20 +88,18 @@ algorithmic reasoning, and independent problem-solving.
 > **Mathematical Foundations → Machine Learning → Deep Learning
 > → Graph Neural Networks (GNNs)**
 
-Deep-ML remains my primary focus. This is supported by three
-complementary studies:
+Deep-ML remains my primary focus, supported by three complementary
+studies:
 
 - **CUDA C++ for HPC:** GPU architecture, parallel algorithms,
   and hardware-aware numerical computation.
 - **AI and Computational Methods for Materials Science:**
-  A resumed, project-based study connecting computational
-  methods with materials science applications.
-- **LeetCode:** Data structures, algorithms, and computational
-  complexity.
+  A project-based study of materials-oriented computational methods,
+  resumed as a complementary activity.
+- **LeetCode:** Data structures, algorithms, and computational complexity.
 
-Alongside these studies, I am preparing for IELTS, with
-particular attention to spoken English and an examination
-target of July 2027.
+I am also preparing for IELTS, with particular attention to spoken
+English and an examination target of July 2027.
 
 I intend to translate these foundations into independent
 computational materials science projects as my problem-solving
@@ -131,9 +131,14 @@ skills develop.
 <h3 align="center">Algorithmic Problem-Solving Fingerprint</h3>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/01-Modern_C%2B%2B-00599C?style=flat-square&amp;logo=cplusplus&amp;logoColor=white" alt="Modern C++ first" />
+  &nbsp;→&nbsp;
+  <img src="https://img.shields.io/badge/02-Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python second" />
+</p>
+
+<p align="center">
   <em>
-    A record of my practice in data structures, algorithms,
-    and computational problem-solving.
+    Data structures, algorithms, and computational complexity.
   </em>
 </p>
 
@@ -141,7 +146,7 @@ skills develop.
   <a href="https://leetcode.com/u/liladiptojoy/">
     <img src="https://leetcard.jacoblin.cool/liladiptojoy?theme=light,dark&amp;font=Inter&amp;ext=heatmap&amp;hide=ranking&amp;animation=false"
          width="80%"
-         alt="Algorithmic Problem-Solving Fingerprint — LeetCode Progress">
+         alt="Algorithmic Problem-Solving Fingerprint — LeetCode Practice Progress">
   </a>
 </p>
 
@@ -150,6 +155,9 @@ skills develop.
     Click the visualization to explore my LeetCode profile.
   </em>
 </p>
+
+I solve each problem in Modern C++ first and then reimplement
+it in Python to strengthen language-independent algorithmic reasoning.
 
 ---
 
@@ -177,7 +185,7 @@ skills develop.
 
 ## Research Motivation & Journey
 
-### From Experimental Materials Science to Computational Research
+### From Experimental Materials Science to AI for Computational Materials Science
 
 My interest in computational materials science began at the
 International Biotechnology Conference 2025, held at BRAC
@@ -235,8 +243,6 @@ materials science.
 
 ### Exploring High-Performance Computing
 
-**August 2026 onward**
-
 My interest in high-performance computing grew from a desire
 to understand how deep learning frameworks such as PyTorch
 execute mathematical operations on GPUs and how parallel
@@ -280,10 +286,9 @@ I aim to develop the mathematical understanding, computational
 competence, and scientific judgment necessary to become an
 independent computational materials researcher.
 
-My long-term scientific interest is in integrating physical
-knowledge, mathematical models, and machine learning to
-develop reliable computational approaches for materials
-understanding, prediction, and discovery.
+I hope to contribute to research that integrates artificial
+intelligence, physical knowledge, and mathematical models to
+address meaningful materials science problems.
 
 ---
 
@@ -362,5 +367,9 @@ computational materials science.
   <a href="https://www.linkedin.com/in/liladiptojoy/">
     <img src="https://img.shields.io/badge/LinkedIn-Lila_Dipto_Joy-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"
          alt="Connect with Lila Dipto Joy on LinkedIn">
+  </a>
+  <a href="https://orcid.org/0009-0009-7508-4599">
+    <img src="https://img.shields.io/badge/ORCID-Academic_Profile-A6CE39?style=for-the-badge&amp;logo=orcid&amp;logoColor=white"
+         alt="ORCID academic profile">
   </a>
 </p>
