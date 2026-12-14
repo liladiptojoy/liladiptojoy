@@ -76,14 +76,15 @@ understanding existing solutions and independently formulating
 scientific problems, selecting appropriate methods, and
 developing solutions from scratch.
 
-Recognizing this gap, I temporarily paused the expansion of
-my broader library-based computational study in December 2026
-and began structured mathematical and algorithmic problem-solving
-through the [Deep-ML Learning Paths](https://www.deep-ml.com/paths).
+Recognizing this distinction, I restructured my learning priorities
+in December 2026, making [Deep-ML Learning Paths](https://www.deep-ml.com/paths)
+my primary focus while continuing my broader library-based
+computational studies as a complementary activity.
 
 Rather than measuring progress by the number of libraries
 I can use, I now prioritize mathematical understanding,
-algorithmic reasoning, and independent problem-solving.
+algorithmic reasoning, and independent problem-solving while
+continuing to explore their applications in computational materials science.
 
 > **Mathematical Foundations → Machine Learning → Deep Learning
 > → Graph Neural Networks (GNNs)**
@@ -94,8 +95,8 @@ studies:
 - **CUDA C++ for HPC:** GPU architecture, parallel algorithms,
   and hardware-aware numerical computation.
 - **AI and Computational Methods for Materials Science:**
-  A project-based study of materials-oriented computational methods,
-  resumed as a complementary activity.
+  Project-based learning in materials-oriented computational methods
+  and scientific applications.
 - **LeetCode:** Data structures, algorithms, and computational complexity.
 
 I am also preparing for IELTS, with particular attention to spoken
