@@ -10,7 +10,7 @@
 
 <p align="center">
   <strong>
-    Computational Materials Science · Materials Informatics · AI · HPC
+    Computational Materials Science · Materials Informatics · Scientific ML · HPC
   </strong>
 </p>
 
@@ -39,9 +39,12 @@ one international oral presentation, and one conference
 poster presentation.
 
 Building upon this experimental foundation, I am pursuing
-self-directed computational studies to understand how physical
-principles, mathematical models, and artificial intelligence
-can be integrated to understand, predict, and discover materials.
+self-directed computational studies, with Deep-ML as my
+primary focus, to strengthen the mathematical and algorithmic
+foundations required for independent scientific research.
+
+My goal is to pursue an MS or PhD in AI-driven computational
+materials science in the United States in Fall 2028.
 
 ---
 
@@ -59,7 +62,7 @@ can be integrated to understand, predict, and discover materials.
 
 ## Current Research & Learning Focus
 
-**December 2026 – July 2027**
+**December 2026 onward**
 
 Through previous project-based learning, I became increasingly
 comfortable understanding existing computational workflows,
@@ -83,9 +86,20 @@ algorithmic reasoning, and independent problem-solving.
 > **Mathematical Foundations → Machine Learning → Deep Learning
 > → Graph Neural Networks (GNNs)**
 
-Alongside this primary focus, I continue studying CUDA C++
-for high-performance scientific computing and preparing for
-IELTS, with particular attention to spoken English.
+Deep-ML remains my primary focus. This is supported by three
+complementary studies:
+
+- **CUDA C++ for HPC:** GPU architecture, parallel algorithms,
+  and hardware-aware numerical computation.
+- **AI and Computational Methods for Materials Science:**
+  A resumed, project-based study connecting computational
+  methods with materials science applications.
+- **LeetCode:** Data structures, algorithms, and computational
+  complexity.
+
+Alongside these studies, I am preparing for IELTS, with
+particular attention to spoken English and an examination
+target of July 2027.
 
 I intend to translate these foundations into independent
 computational materials science projects as my problem-solving
@@ -114,6 +128,29 @@ skills develop.
   </em>
 </p>
 
+<h3 align="center">Algorithmic Problem-Solving Fingerprint</h3>
+
+<p align="center">
+  <em>
+    A record of my practice in data structures, algorithms,
+    and computational problem-solving.
+  </em>
+</p>
+
+<p align="center">
+  <a href="https://leetcode.com/u/liladiptojoy/">
+    <img src="https://leetcard.jacoblin.cool/liladiptojoy?theme=light,dark&amp;font=Inter&amp;ext=heatmap&amp;hide=ranking&amp;animation=false"
+         width="80%"
+         alt="Algorithmic Problem-Solving Fingerprint — LeetCode Progress">
+  </a>
+</p>
+
+<p align="center">
+  <em>
+    Click the visualization to explore my LeetCode profile.
+  </em>
+</p>
+
 ---
 
 ## Computational Portfolio
@@ -130,7 +167,11 @@ skills develop.
 
 ### 03 · [AI and Computational Methods for Materials Science](https://github.com/liladiptojoy/AI-and-Computational-Methods-for-Materials-Science)
 
-![Temporarily Paused](https://img.shields.io/badge/Temporarily_Paused-A65D00?style=flat-square)
+![Complementary Study](https://img.shields.io/badge/Complementary_Study-0054CC?style=flat-square)
+
+### 04 · [Data Structures & Algorithms — LeetCode](https://leetcode.com/u/liladiptojoy/)
+
+![Complementary Study](https://img.shields.io/badge/Complementary_Study-0054CC?style=flat-square)
 
 ---
 
@@ -194,6 +235,8 @@ materials science.
 
 ### Exploring High-Performance Computing
 
+**August 2026 onward**
+
 My interest in high-performance computing grew from a desire
 to understand how deep learning frameworks such as PyTorch
 execute mathematical operations on GPUs and how parallel
@@ -233,17 +276,14 @@ not simply whether its implementation runs.**
 
 ### Long-Term Research Objective
 
-My long-term goal is to pursue an MS or PhD in AI-driven
-computational materials science in the United States
-in Fall 2028.
-
 I aim to develop the mathematical understanding, computational
 competence, and scientific judgment necessary to become an
 independent computational materials researcher.
 
-I hope to contribute to research that integrates physical
+My long-term scientific interest is in integrating physical
 knowledge, mathematical models, and machine learning to
-address meaningful materials science problems.
+develop reliable computational approaches for materials
+understanding, prediction, and discovery.
 
 ---
 
